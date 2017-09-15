@@ -87,7 +87,7 @@ JavaScript Style Guide
 
   > Why? `let` is block-scoped rather than function-scoped like `var`.
 
-    ```javascript
+  ```javascript
     // bad
     var count = 1;
     if (true) {
