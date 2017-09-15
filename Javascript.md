@@ -590,7 +590,7 @@ JavaScript Style Guide
 
   > Why not? If you have a fairly complicated function, you might move that logic out into its own function declaration.
 
-    ```javascript
+  ```javascript
     // bad
     [1, 2, 3].map(function (x) {
       const y = x + 1;
@@ -610,7 +610,7 @@ JavaScript Style Guide
 
   > Why not? If you plan on returning an object.
 
-    ```javascript
+  ```javascript
     // good
     [1, 2, 3].map(number => `A string containing the ${number}.`);
 
@@ -631,7 +631,7 @@ JavaScript Style Guide
 
   > Why? It shows clearly where the function starts and ends.
 
-    ```js
+  ```javascript
     // bad
     [1, 2, 3].map(number => 'As time went by, the string containing the ' +
       `${number} became much longer. So we needed to break it over multiple ` +
@@ -650,7 +650,7 @@ JavaScript Style Guide
 
   > Why? Less visual clutter.
 
-    ```js
+  ```javascript
     // good
     [1, 2, 3].map(x => x * x);
 
@@ -667,7 +667,7 @@ JavaScript Style Guide
 
   > Why? `class` syntax is more concise and easier to reason about.
 
-    ```javascript
+  ```javascript
     // bad
     function Queue(contents = []) {
       this._queue = [...contents];
@@ -696,7 +696,7 @@ JavaScript Style Guide
 
   > Why? It is a built-in way to inherit prototype functionality without breaking `instanceof`.
 
-    ```javascript
+  ```javascript
     // bad
     const inherits = require('inherits');
     function PeekableQueue(contents) {
