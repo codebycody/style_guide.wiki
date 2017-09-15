@@ -73,6 +73,7 @@ JavaScript Style Guide
 
   > Why? This ensures that you can't reassign your references (mutation), which can lead to bugs and difficult to comprehend code.
 
+
     ```javascript
     // bad
     var a = 1;
